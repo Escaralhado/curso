@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+
+a {
+    text-decoration: none;
+}
+
+.menu {
+    width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+    background-color: skyblue;
+
+}
+
+.menu > a {
+    color: blue;
+    font-size: 19px;
+    margin: 0 10px;
+    background-color: skyblue;
+    border-right: 2px solid darkblue;
+    padding: 5px;
+    display: inline-block;
+
+
+}
